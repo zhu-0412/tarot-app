@@ -1,0 +1,30 @@
+[
+  {
+    "id": "single",
+    "name": "单张牌",
+    "description": "适合每日运势、简单问题、快速指引",
+    "positions": ["当前指引"],
+    "card_count": 1
+  },
+  {
+    "id": "three_timeline",
+    "name": "时间流",
+    "description": "适合一般问题，了解事情的过去、现在和未来发展脉络",
+    "positions": ["过去", "现在", "未来"],
+    "card_count": 3
+  },
+  {
+    "id": "three_situation",
+    "name": "处境分析",
+    "description": "适合需要具体行动方案的问题，分析处境并给出行动建议",
+    "positions": ["当前处境", "建议行动", "可能结果"],
+    "card_count": 3
+  },
+  {
+    "id": "relationship",
+    "name": "关系牌阵",
+    "description": "适合感情、友谊、家庭等人际关系类问题",
+    "positions": ["你的状态", "对方的状态", "关系发展"],
+    "card_count": 3
+  }
+]
